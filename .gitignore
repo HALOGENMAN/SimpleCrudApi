@@ -1,0 +1,81 @@
+## Build artifacts
+[Bb]in/
+[Oo]bj/
+out/
+artifacts/
+
+## Logs
+*.log
+logs/
+
+## ASP.NET Hosting/Publish
+PublishProfiles/
+*.pubxml
+*.publishsettings
+
+## User-specific files
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+## Visual Studio
+.vs/
+
+## Visual Studio Code
+.vscode/
+.history/
+
+## Generated files
+Generated\ Files/
+
+## Entity Framework Core
+*Migrations/*.Designer.cs
+*.mdf
+*.ldf
+*.db
+*.dacpac
+
+## NuGet
+*.nupkg
+*.snupkg
+packages/
+*.nuget.props
+*.nuget.targets
+
+## Rider / Resharper
+_ReSharper*/
+.idea/
+*.DotSettings.user
+*.sln.iml
+
+## temp files
+*.tmp
+*.temp
+*.cache
+
+## OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+## Docker
+**/.dockerignore
+docker-compose.override.yml
+
+## Node (if Web or SPA mixed with API)
+node_modules/
+npm-debug.log
+yarn-error.log
+package-lock.json
+
+## Secrets config
+appsettings.Development.json
+appsettings.Local.json
+appsettings.*.json
+!appsettings.json     # allow main config to stay
+
+## Certificates
+*.pfx
+*.p12
+*.crt
